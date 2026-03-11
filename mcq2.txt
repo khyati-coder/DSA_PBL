@@ -1,0 +1,60 @@
+11. Best case Quick Sort?
+A. O(n log n)
+B. O(n^2)
+C. O(log n)
+D. O(n)
+Answer: 65
+12. Uses hashing?
+A. Linked List
+B. Stack
+C. Hash Table
+D. Queue
+Answer: 67
+13. Tree for DB indexing?
+A. Binary
+B. AVL
+C. B-Tree
+D. Heap
+Answer: 67
+14. Max nodes in binary tree of height h?
+A. 2^h
+B. 2^(h+1)-1
+C. 2^(h-1)
+D. h^2
+Answer: 66
+15. Not a linear DS?
+A. Array
+B. Stack
+C. Queue
+D. Graph
+Answer: 68
+16. Space complexity of recursive factorial?
+A. O(1)
+B. O(n)
+C. O(log n)
+D. O(n^2)
+Answer: 66
+17. Traversal using stack?
+A. Inorder
+B. Level order
+C. Postorder
+D. BFS
+Answer: 65
+18. Algorithm for shortest path?
+A. Kruskal
+B. Dijkstra
+C. Prim
+D. Floyd–Warshall
+Answer: 66
+19. Rear & front equal in circular queue when?
+A. Full
+B. Empty
+C. One element
+D. None
+Answer: 66
+20. DS for function call management?
+A. Queue
+B. Stack
+C. Array
+D. Tree
+Answer: 66

@@ -1,0 +1,60 @@
+1. Which data structure uses LIFO?
+A. Queue
+B. Stack
+C. Array
+D. Linked List
+Answer: 66
+2. Which is used in recursion?
+A. Queue
+B. Stack
+C. Linked List
+D. Array
+Answer: 66
+3. Traversal of BST giving sorted order?
+A. Preorder
+B. Inorder
+C. Postorder
+D. Level order
+Answer: 66
+4. Time complexity of binary search?
+A. O(n)
+B. O(log n)
+C. O(n^2)
+D. O(1)
+Answer: 66
+5. Data structure for BFS?
+A. Stack
+B. Queue
+C. Tree
+D. Heap
+Answer: 66
+6. Sorting best for nearly sorted data?
+A. Merge Sort
+B. Insertion Sort
+C. Bubble Sort
+D. Selection Sort
+Answer: 66
+7. In max heap, largest element is at?
+A. Left child
+B. Right child
+C. Root node
+D. Leaf node
+Answer: 67
+8. Operation not possible in queue?
+A. Insertion at rear
+B. Deletion from front
+C. Deletion from rear
+D. Traversing
+Answer: 67
+9. Data structure to check balanced parentheses?
+A. Queue
+B. Array
+C. Stack
+D. Linked List
+Answer: 67
+10. Which is not stable sorting?
+A. Bubble
+B. Insertion
+C. Quick
+D. Merge
+Answer: 67
